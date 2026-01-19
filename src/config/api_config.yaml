@@ -1,0 +1,6 @@
+# Customer Segmentation Configuration
+# Version: 1.0
+# Bu dosya müşteri segmentasyonu için deterministik kuralları tanımlar
+
+version: "1.0"
+company_id: "363809ac-928d-4318-aa2e-bd7ec6dcf6a9"
